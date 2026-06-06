@@ -1,0 +1,16 @@
+Open the frontend app in your browser. On the login page, look for a small gear icon in the top right corner. Click it.
+A slide-in panel opens called Backend Config. Paste your Google Apps Script Web App URL into the Web App URL field. Optionally paste the spreadsheet URL as well, so you can open it quickly later.
+Click Save URLs, then close the panel and refresh the page. The app is now connected to your backend.
+
+The very first time you load the app after connecting a fresh backend, the system detects there is no admin account configured yet. The login form automatically switches to Create Admin Account mode.
+Enter a username of your choice and a secure password. Confirm the password in the third field. Click Create and Sign In.
+Your credentials are stored as a secure hash in the Settings sheet — never in plain text. You are now logged in as the admin.
+If everything loads correctly, your setup is complete.
+And that is the full Gym CRM — a production-ready gym management system with zero infrastructure cost.
+If this video helped you, hit like and subscribe. I post more tools like this regularly.
+
+Drop a comment if you have any questions about the setup and I will answer every one.
+
+The source code link is in the description below. Thanks for watching and See you in the next one.
+
+

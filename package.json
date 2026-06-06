@@ -1,0 +1,21 @@
+{
+  "name": "tts-audio-generator",
+  "version": "1.0.0",
+  "description": "Text-to-Speech audio generator using Google's Gemini AI with Google Docs integration",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "cli": "node cli.js",
+    "demo": "node src/main.js",
+    "help": "node cli.js --help",
+    "gdocs-example": "node examples/google-docs-example.js",
+    "quick-example": "node examples/quick-example.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.4.0",
+    "dotenv": "^16.5.0",
+    "googleapis": "^144.0.0",
+    "wav": "^1.0.2"
+  }
+}
